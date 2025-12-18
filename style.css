@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1220px;
+  margin: auto;
+  padding: 0px 20px;
+}git 
+.ota {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.bola1 {
+  width: 300px;
+  background-color: white;
+  margin-left: 30px;
+}
+img {
+  width: 300px;
+}
+.bola2 {
+  width: 300px;
+  background-color: white;
+  margin-left: 30px;
+}
+.bola3 {
+  width: 300px;
+  background-color: white;
+   margin-left: 30px;
+}
+.btn{
+    width: 163px;
+    height: 68px;
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+    border: none;
+}
+p{
+    width: 250px;
+}
